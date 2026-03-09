@@ -20,6 +20,9 @@ func main() {
 
 	app.Post("/todos", services.CreateTodo)
 	app.Get("/todos", services.GetTodos)
+	app.Get("/todos/:id", services.GetTodo)
+	app.Put("/todos/:id", services.UpdateTodo)
+	app.Delete("todos/:id", services.DeleteTodo)
 
 	app.Listen("localhost:3000")
 }
